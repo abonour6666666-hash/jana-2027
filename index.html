@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>سنة جديدة سعيدة يا جنى 2027 ✨ | من نور الدين</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Amiri & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* =========================================================
+         * Royal Winter Luxury Palette (Emerald & Champagne Gold)
+         * ========================================================= */
+        :root {
+            --emerald-deep: #041612;
+            --emerald-mid: #0b2d24;
+            --gold-main: #d4af37;
+            --gold-light: #f5e6a3;
+            --gold-dark: #9c7a1f;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: radial-gradient(circle at top center, var(--emerald-mid) 0%, var(--emerald-deep) 60%, #020e0b 100%);
+            color: #f8f5e6;
+            min-height: 100vh;
+            overflow-x: hidden;
+            margin: 0;
+        }
+
+        .font-amiri {
+            font-family: 'Amiri', serif;
+        }
+
+        /* Luxury Gold Gradient Text */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #fff6cf 0%, #f5e6a3 35%, #d4af37 70%, #aa8220 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Glassmorphism Royal Cards */
+        .glass-card {
+            background: rgba(11, 45, 36, 0.55);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 175, 55, 0.32);
+            box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(245, 230, 163, 0.16);
+        }
+
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.75) 50%, transparent 100%);
+        }
+
+        /* Wax Seal Pulse Animation */
+        @keyframes sealPulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.55), 0 15px 35px rgba(0, 0, 0, 0.65);
+            }
+            50% {
+                transform: scale(1.06);
+                box-shadow: 0 0 0 20px rgba(212, 175, 55, 0), 0 20px 45px rgba(212, 175, 55, 0.35);
+            }
+        }
+        .wax-seal {
+            animation: sealPulse 2.8s infinite ease-in-out;
+            background: radial-gradient(circle at 30% 30%, #fff6cf 0%, #f5e6a3 25%, #d4af37 60%, #8a6412 100%);
+        }
+
+        /* Snow Globe Shake Animation */
+        @keyframes globeShake {
+            0% { transform: rotate(0deg) scale(1); }
+            20% { transform: rotate(-7deg) scale(1.03); }
+            40% { transform: rotate(7deg) scale(1.04); }
+            60% { transform: rotate(-5deg) scale(1.03); }
+            80% { transform: rotate(4deg) scale(1.01); }
+            100% { transform: rotate(0deg) scale(1); }
+        }
+        .globe-shaking {
+            animation: globeShake 0.65s ease-in-out;
+        }
+
+        /* Mini Snow inside Globe */
+        @keyframes innerSnow {
+            0% { transform: translateY(-10px); opacity: 0; }
+            25% { opacity: 0.9; }
+            80% { opacity: 0.8; }
+            100% { transform: translateY(150px); opacity: 0; }
+        }
+        .globe-flake {
+            position: absolute;
+            top: -10px;
+            width: 4px;
+            height: 4px;
+            border-radius: 999px;
+            background: #f5e6a3;
+            animation: innerSnow linear infinite;
+            pointer-events: none;
+        }
+
+        /* 3D Flip Promise Cards */
+        .flip-card {
+            perspective: 1100px;
+            cursor: pointer;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 1.5rem;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+
+        /* Vinyl Spin for Music Badge */
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .vinyl-spinning {
+            animation: spinSlow 6s linear infinite;
+        }
+
+        /* Floating Wish Lantern */
+        @keyframes lanternRise {
+            0% {
+                transform: translate(-50%, 0) scale(0.9);
+                opacity: 0;
+            }
+            12% { opacity: 1; }
+            85% { opacity: 0.92; }
+            100% {
+                transform: translate(calc(-50% + var(--drift-x, 30px)), -90vh) scale(0.45);
+                opacity: 0;
+            }
+        }
+        .floating-lantern {
+            position: fixed;
+            bottom: 8vh;
+            left: 50%;
+            z-index: 60;
+            pointer-events: none;
+            animation: lanternRise 6.8s ease-in forwards;
+        }
+
+        /* VIP Ticket */
+        .ticket-card {
+            position: relative;
+            background: linear-gradient(135deg, rgba(11, 45, 36, 0.92) 0%, rgba(4, 22, 18, 0.96) 100%);
+            border: 1.5px solid rgba(212, 175, 55, 0.5);
+        }
+
+        /* Stamp Badge on Redeemed Coupon */
+        @keyframes stampDrop {
+            0% { transform: scale(2.2) rotate(-18deg); opacity: 0; }
+            60% { transform: scale(0.95) rotate(-8deg); opacity: 1; }
+            100% { transform: scale(1) rotate(-8deg); opacity: 1; }
+        }
+        .redeemed-stamp {
+            animation: stampDrop 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            border: 2px solid #f5e6a3;
+            box-shadow: 0 0 18px rgba(212, 175, 55, 0.45);
+        }
+
+        /* Gentle Float */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+
+        /* Fade-in Reveal on Scroll */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.85s ease, transform 0.85s ease;
+        }
+        .reveal-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Luxury Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #041612; }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(212, 175, 55, 0.45);
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="relative antialiased selection:bg-[#d4af37]/30 selection:text-[#f5e6a3]">
+
+    <!-- Background Live Canvas (Golden Snow & Twinkling Stars) -->
+    <canvas id="bg-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <!-- Foreground Canvas (Firework Bursts & Sparkles) -->
+    <canvas id="fx-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-50"></canvas>
+
+    <!-- Floating Golden Music Toggle Button -->
+    <button id="music-toggle" aria-label="تشغيل أو إيقاف الموسيقى"
+        class="fixed top-4 left-4 z-40 flex items-center gap-2.5 px-3.5 py-2 rounded-full glass-card text-[#f5e6a3] text-xs sm:text-sm font-semibold border border-[#d4af37]/45 hover:border-[#f5e6a3] transition-all active:scale-95 shadow-xl">
+        <div id="vinyl-icon" class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#181818] via-[#3a3a3a] to-[#0a0a0a] border border-[#d4af37] flex items-center justify-center">
+            <div class="w-2 h-2 rounded-full bg-[#d4af37]"></div>
+        </div>
+        <span id="music-label">المزيكا</span>
+    </button>
+
+    <!-- ========================================================= -->
+    <!-- 1. OPENING OVERLAY (GOLDEN WAX SEAL)                      -->
+    <!-- ========================================================= -->
+    <div id="intro-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-5 text-center transition-all duration-1000 ease-in-out"
+         style="background: radial-gradient(circle at center, #0b2d24 0%, #041612 65%, #020e0b 100%);">
+
+        <div class="glass-card rounded-3xl p-8 sm:p-12 max-w-md w-full border border-[#d4af37]/50 relative overflow-hidden">
+            <span class="absolute top-3 right-4 text-[#d4af37]/50 text-lg">✦</span>
+            <span class="absolute top-3 left-4 text-[#d4af37]/50 text-lg">✦</span>
+            <span class="absolute bottom-3 right-4 text-[#d4af37]/50 text-lg">✦</span>
+            <span class="absolute bottom-3 left-4 text-[#d4af37]/50 text-lg">✦</span>
+
+            <p class="text-[#d4af37] text-xs sm:text-sm tracking-widest mb-3 font-semibold">
+                <i class="fa-solid fa-sparkles ml-1"></i> سنة جديدة 2027
+            </p>
+
+            <h1 class="font-amiri text-3xl sm:text-4xl font-bold text-gold-gradient mb-3 leading-snug">
+                إلى بنوتى الغالية.. جنى
+            </h1>
+
+            <p class="text-[#e8e0c8]/85 text-sm sm:text-base mb-9 leading-relaxed">
+                هدية بسيطة وشيك تليق بيكي يا <span class="text-[#f5e6a3] font-bold">ام وتين</span> في بداية 2027..
+                <br>اضغطي على الختم الدهبي وافتحيها.
+            </p>
+
+            <!-- Golden Wax Seal Button -->
+            <button id="open-gift-btn"
+                class="wax-seal group relative w-32 h-32 mx-auto rounded-full flex flex-col items-center justify-center text-[#1a1303] cursor-pointer border-2 border-[#fff6cf]/80 focus:outline-none">
+                <i class="fa-solid fa-gift text-2xl sm:text-3xl mb-1 group-hover:scale-110 transition-transform"></i>
+                <span class="text-[11px] font-extrabold tracking-wide leading-tight px-3">افتحي هديتك يا بنوتى</span>
+            </button>
+
+            <p class="mt-7 text-[11px] text-[#d4af37]/75 tracking-wider">تشغل الموسيقى الهادية والألعاب النارية ✨</p>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- MAIN PAGE CONTENT                                         -->
+    <!-- ========================================================= -->
+    <main id="main-content" class="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 pb-24 pt-20 opacity-0 transition-opacity duration-1000">
+
+        <!-- 2. HERO HEADER & FIREWORKS BUTTON -->
+        <section class="text-center py-8 sm:py-14 reveal-section">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#d4af37]/10 border border-[#d4af37]/35 text-[#f5e6a3] text-xs sm:text-sm mb-6 animate-float">
+                <i class="fa-solid fa-star text-[#d4af37]"></i>
+                <span>Happy New Year 2027</span>
+                <i class="fa-solid fa-star text-[#d4af37]"></i>
+            </div>
+
+            <h1 class="font-amiri text-3xl sm:text-5xl md:text-6xl font-bold text-gold-gradient leading-tight mb-5 drop-shadow-lg">
+                كل سنة وانتي أحلى حاجة في حياتي..
+                <br>
+                <span class="text-2xl sm:text-4xl md:text-5xl block mt-2">Happy New Year 2027</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-[#ebe3c9]/90 max-w-xl mx-auto leading-relaxed mb-8">
+                سنة جديدة علينا وإنتي دايماً منورة دنيتي يا <span class="text-[#f5e6a3] font-bold">ام وتين</span> ✨
+            </p>
+
+            <!-- Celebratory Fireworks Trigger Button -->
+            <button id="fireworks-btn"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-l from-[#d4af37] via-[#f5e6a3] to-[#d4af37] text-[#1a1303] font-bold text-sm sm:text-base shadow-[0_10px_30px_rgba(212,175,55,0.3)] hover:brightness-110 active:scale-95 transition-all">
+                <span>احتفال 2027 ✨</span>
+            </button>
+
+            <div class="gold-divider w-48 mx-auto mt-12"></div>
+        </section>
+
+        <!-- 3. LIVE RELATIONSHIP COUNTER (Since April 26, 2025) -->
+        <section class="my-8 sm:my-12 reveal-section">
+            <div class="glass-card rounded-3xl p-6 sm:p-9 text-center relative overflow-hidden">
+                <div class="absolute -top-12 -right-12 w-32 h-32 bg-[#d4af37]/10 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-12 -left-12 w-32 h-32 bg-[#d4af37]/10 rounded-full blur-2xl"></div>
+
+                <p class="text-[#d4af37] text-xs sm:text-sm font-semibold tracking-wider mb-1">
+                    <i class="fa-solid fa-heart text-[#c93b52] ml-1 animate-pulse"></i>
+                    من يوم 26 أبريل 2025
+                </p>
+                <h2 class="font-amiri text-2xl sm:text-3xl font-bold text-[#f5e6a3] mb-6">
+                    عدى من عمرنا سوا
+                </h2>
+
+                <div class="grid grid-cols-4 gap-2 sm:gap-5 max-w-lg mx-auto">
+                    <div class="rounded-2xl bg-[#041612]/80 border border-[#d4af37]/35 py-3 sm:py-4 px-1">
+                        <div id="count-days" class="text-2xl sm:text-4xl font-extrabold text-gold-gradient tabular-nums">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#e8e0c8]/75 mt-1">يوم</div>
+                    </div>
+                    <div class="rounded-2xl bg-[#041612]/80 border border-[#d4af37]/35 py-3 sm:py-4 px-1">
+                        <div id="count-hours" class="text-2xl sm:text-4xl font-extrabold text-gold-gradient tabular-nums">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#e8e0c8]/75 mt-1">ساعة</div>
+                    </div>
+                    <div class="rounded-2xl bg-[#041612]/80 border border-[#d4af37]/35 py-3 sm:py-4 px-1">
+                        <div id="count-minutes" class="text-2xl sm:text-4xl font-extrabold text-gold-gradient tabular-nums">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#e8e0c8]/75 mt-1">دقيقة</div>
+                    </div>
+                    <div class="rounded-2xl bg-[#041612]/80 border border-[#d4af37]/35 py-3 sm:py-4 px-1">
+                        <div id="count-seconds" class="text-2xl sm:text-4xl font-extrabold text-gold-gradient tabular-nums">0</div>
+                        <div class="text-[11px] sm:text-xs text-[#e8e0c8]/75 mt-1">ثانية</div>
+                    </div>
+                </div>
+                <p class="text-xs text-[#d4af37]/80 mt-5">وكل ثانية بتعدي غلاوتك في قلبي بتكبر أكتر ❤️</p>
+            </div>
+        </section>
+
+        <!-- 4. THE ROMANTIC LETTER SECTION (VERBATIM) -->
+        <section class="my-12 sm:my-16 reveal-section">
+            <div class="glass-card rounded-3xl p-7 sm:p-11 relative overflow-hidden border border-[#d4af37]/45">
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-[#d4af37]/25">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/45 flex items-center justify-center text-[#f5e6a3]">
+                            <i class="fa-solid fa-feather-pointed"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-amiri text-xl sm:text-2xl font-bold text-[#f5e6a3]">الجواب</h3>
+                            <p class="text-[11px] text-[#d4af37]/85">إلى: جنى (بنوتي / ام وتين)</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-crown text-[#d4af37]/70 text-xl"></i>
+                </div>
+
+                <div class="font-amiri text-lg sm:text-xl leading-[2.1] text-[#f6f0de] space-y-5">
+                    <p class="text-[#f5e6a3] font-bold text-xl sm:text-2xl">
+                        إلى أغلى إنسانة في حياتي..
+                    </p>
+
+                    <p>
+                        كل سنة وإنتي طيبة وكل سنة وإحنا سوا ومع بعض على الحلوة والمرة.<br>
+                        من يوم 26 أبريل 2025 وحياتي كلها اتغيرت وبقى لوجودك طعم تاني خالص إنتي مش بس حبيبتي إنتي الأمان والسند وأحلى حاجة حصلتلي في الدنيا.
+                    </p>
+
+                    <p>
+                        عارف إن السنة دي مش سهلة عليكي وإن ضغط تالتة ثانوي والمذاكرة وتعب الأيام بيكون تقيل ساعات بس عايزك دايماً واثقة إنك قدها وقدود وإني في ضهرك في كل خطوة ومش هسيبك لوحدك أبداً.<br>
+                        كل لحظة تعب دلوقتي بتقربنا من اليوم اللي نحتفل فيه بنجاحك وفرحتك وإنتي محققة كل أحلامك.
+                    </p>
+
+                    <p>
+                        ف عايز اقولك انى هدخل السنه الجديده وانا جمبي اجمل بنت شافتها عينى مش بس قمر لا هيا من جواها نضيفه وقلبها ابيض فعلا.<br>
+                        انا جمبك عرفت يعنى اى حب وانا جمبك وههفضل جمبك ف الصعب قبل السهل ومش هتخلى عنك.<br>
+                        احنا اه بعاد عن بعض ومش بنتكلم دايما ولا بنتكلم علطول بس انتى عايشه جوايا وعايشه جوا قلبى.<br>
+                        انتى اه مش قدامى بس صورتك ف قلبى وعقلى.<br>
+                        ونفضل جمب بعض ولا اخر العمر مع بعض وادينا ف ايد بعض ومكملين سوى.
+                    </p>
+
+                    <p>
+                        يارب 2027 تكون سنة خير وجبر خاطر عليكي وتكون مليانة ضحك وراحة بال وتفضلي فيها معايا وجنبي دايماً.
+                    </p>
+
+                    <p class="text-[#f5e6a3] font-bold text-xl sm:text-2xl pt-2">
+                        بحبك أوي يا ام وتين. ❤️
+                    </p>
+                </div>
+
+                <div class="mt-8 pt-4 border-t border-[#d4af37]/25 flex items-center justify-between">
+                    <span class="text-xs text-[#d4af37]/75">يناير 2027 ✨</span>
+                    <div class="text-left">
+                        <p class="text-xs text-[#e8e0c8]/75">بكل الحب،</p>
+                        <p class="font-amiri text-2xl font-bold text-gold-gradient">نور الدين</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. INTERACTIVE GOLDEN SNOW GLOBE ("ليه بحبك؟") -->
+        <section class="my-12 sm:my-16 reveal-section">
+            <div class="glass-card rounded-3xl p-7 sm:p-10 text-center border border-[#d4af37]/45">
+                <p class="text-[#d4af37] text-xs font-semibold tracking-widest mb-1">دوسي على الكرة عشان يطلعلك سبب جديد</p>
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-gold-gradient mb-8">ليه بحبك؟</h2>
+
+                <div class="flex flex-col items-center">
+                    <button id="snow-globe-btn" aria-label="اضغطي على كرة التلج"
+                        class="group relative focus:outline-none cursor-pointer transition-transform active:scale-95">
+                        <!-- Glass Dome -->
+                        <div id="globe-dome"
+                            class="w-52 h-52 sm:w-60 sm:h-60 rounded-full border-2 border-[#f5e6a3]/60 relative overflow-hidden flex items-center justify-center p-5 text-center shadow-[inset_0_0_35px_rgba(245,230,163,0.22),0_0_35px_rgba(212,175,55,0.22)]"
+                            style="background: radial-gradient(circle at 30% 25%, rgba(255,248,220,0.22) 0%, rgba(11,45,36,0.6) 55%, rgba(4,22,18,0.88) 100%);">
+                            
+                            <!-- Floating Gold Snow Inside Dome -->
+                            <div id="globe-snow-container" class="absolute inset-0 pointer-events-none"></div>
+
+                            <!-- Specular Glass Shine -->
+                            <div class="absolute top-4 left-6 w-12 h-6 rounded-full bg-white/20 -rotate-45 blur-[1px]"></div>
+
+                            <!-- Reason Display inside Globe -->
+                            <div id="reason-text" class="relative z-10 font-amiri text-lg sm:text-xl font-bold text-[#f5e6a3] leading-relaxed transition-opacity duration-300">
+                                دوسي عليّا يا بنوتى ✨
+                            </div>
+                        </div>
+
+                        <!-- Golden Pedestal Base -->
+                        <div class="w-40 sm:w-48 h-8 mx-auto -mt-3 rounded-t-md rounded-b-2xl bg-gradient-to-b from-[#d4af37] via-[#aa8220] to-[#6e5010] border-t border-[#fff6cf]/70 shadow-xl flex items-center justify-center">
+                            <span class="text-[10px] font-bold tracking-widest text-[#1a1303] uppercase">Jana & Nour</span>
+                        </div>
+                    </button>
+
+                    <p id="reason-counter" class="text-xs text-[#d4af37]/80 mt-5">سبب 0 من 10 • اضغطي تاني لسبب جديد 💛</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. INTERACTIVE 3D FLIP PROMISE CARDS ("كروت الوعود") -->
+        <section class="my-12 sm:my-16 reveal-section">
+            <div class="text-center mb-8">
+                <p class="text-[#d4af37] text-xs font-semibold tracking-widest mb-2">اضغطي على كل كارت عشان يلف ✨</p>
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-gold-gradient">كروت الوعود</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="flip-card h-64" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card p-6 flex flex-col items-center justify-center text-center border border-[#d4af37]/45">
+                            <div class="w-14 h-14 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/50 flex items-center justify-center text-[#f5e6a3] text-2xl mb-4">
+                                <i class="fa-solid fa-ring"></i>
+                            </div>
+                            <h3 class="font-amiri text-2xl font-bold text-[#f5e6a3]">وعدي ليكي</h3>
+                            <p class="text-xs text-[#d4af37]/75 mt-3">اضغطي لفتح الوعد</p>
+                        </div>
+                        <div class="flip-card-back p-6 flex flex-col items-center justify-center text-center bg-gradient-to-br from-[#0b2d24] to-[#041612] border-2 border-[#f5e6a3]/70 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+                            <i class="fa-solid fa-heart text-[#f5e6a3] text-xl mb-3"></i>
+                            <p class="font-amiri text-lg sm:text-xl text-[#f8f5e6] leading-relaxed">
+                                أوعدك إني هفضل في ضهرك في الصعب قبل السهل، وإن صورتك ومكانك في قلبي عمرهم ما هيتغيروا مهما بعدتنا المسافات.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="flip-card h-64" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card p-6 flex flex-col items-center justify-center text-center border border-[#d4af37]/45">
+                            <div class="w-14 h-14 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/50 flex items-center justify-center text-[#f5e6a3] text-2xl mb-4">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="font-amiri text-2xl font-bold text-[#f5e6a3]">دعمي في تالتة ثانوي</h3>
+                            <p class="text-xs text-[#d4af37]/75 mt-3">اضغطي لفتح الوعد</p>
+                        </div>
+                        <div class="flip-card-back p-6 flex flex-col items-center justify-center text-center bg-gradient-to-br from-[#0b2d24] to-[#041612] border-2 border-[#f5e6a3]/70 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+                            <i class="fa-solid fa-star text-[#f5e6a3] text-xl mb-3"></i>
+                            <p class="font-amiri text-lg sm:text-xl text-[#f8f5e6] leading-relaxed">
+                                كل يوم مذاكرة وتعب هيعدي وأنا واثق فيكي وفخور بيكي، ومستني اليوم اللي أحتفل فيه بنجاحك وإنتي محققة حلمك.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="flip-card h-64" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card p-6 flex flex-col items-center justify-center text-center border border-[#d4af37]/45">
+                            <div class="w-14 h-14 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/50 flex items-center justify-center text-[#f5e6a3] text-2xl mb-4">
+                                <i class="fa-solid fa-champagne-glasses"></i>
+                            </div>
+                            <h3 class="font-amiri text-2xl font-bold text-[#f5e6a3]">سنة 2027 سوا</h3>
+                            <p class="text-xs text-[#d4af37]/75 mt-3">اضغطي لفتح الوعد</p>
+                        </div>
+                        <div class="flip-card-back p-6 flex flex-col items-center justify-center text-center bg-gradient-to-br from-[#0b2d24] to-[#041612] border-2 border-[#f5e6a3]/70 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+                            <i class="fa-solid fa-sparkles text-[#f5e6a3] text-xl mb-3"></i>
+                            <p class="font-amiri text-lg sm:text-xl text-[#f8f5e6] leading-relaxed">
+                                2027 هتكون سنة خير وجبر خاطر وفرحة لينا سوا، وإيدينا في إيد بعض مكملين لآخر العمر.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. VIP TICKET & COUPONS FOR 2027 (with localStorage) -->
+        <section class="my-12 sm:my-16 reveal-section">
+            <div class="text-center mb-8">
+                <p class="text-[#d4af37] text-xs font-semibold tracking-widest mb-2">صالحة طوال سنة 2027 • مخصصة لـ ام وتين فقط</p>
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-gold-gradient">تذكرة VIP لـ 2027 🎟️</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5" id="coupons-grid">
+                <!-- Coupons injected via JavaScript -->
+            </div>
+        </section>
+
+        <!-- 8. WISHING LANTERN FOR 2027 -->
+        <section class="my-12 sm:my-16 reveal-section">
+            <div class="glass-card rounded-3xl p-7 sm:p-10 text-center border border-[#d4af37]/45">
+                <div class="w-14 h-14 mx-auto rounded-full bg-gradient-to-b from-[#f5e6a3]/25 to-[#d4af37]/10 border border-[#d4af37]/50 flex items-center justify-center text-[#f5e6a3] text-2xl mb-4">
+                    <i class="fa-solid fa-fire-flame-curved"></i>
+                </div>
+                <h2 class="font-amiri text-2xl sm:text-3xl font-bold text-gold-gradient mb-2">فانوس الأمنيات</h2>
+                <p class="text-xs sm:text-sm text-[#e8e0c8]/80 mb-6">اكتبي أمنيتك للسنة الجديدة واطلقيها في السما مع فانوس دهبي ✨</p>
+
+                <div class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+                    <input id="wish-input" type="text" maxlength="100" placeholder="اكتبي أمنيتك لـ 2027 هنا..."
+                        class="flex-1 rounded-2xl bg-[#041612]/85 border border-[#d4af37]/40 px-4 py-3 text-sm text-[#f8f5e6] placeholder-[#d4af37]/45 focus:outline-none focus:border-[#f5e6a3] transition-colors">
+                    <button id="send-wish-btn"
+                        class="px-6 py-3 rounded-2xl bg-gradient-to-l from-[#d4af37] to-[#f5e6a3] text-[#1a1303] font-bold text-sm shadow-lg hover:brightness-110 active:scale-95 transition-all whitespace-nowrap">
+                        أطلقي الفانوس <i class="fa-solid fa-paper-plane mr-1"></i>
+                    </button>
+                </div>
+
+                <p id="wish-feedback" class="mt-4 text-sm text-[#f5e6a3] font-medium h-6 transition-opacity duration-500 opacity-0"></p>
+            </div>
+        </section>
+
+        <!-- Minimal Footer -->
+        <footer class="text-center pt-8 pb-4 text-sm text-[#d4af37]/80 reveal-section">
+            <div class="gold-divider w-36 mx-auto mb-5"></div>
+            <p class="font-amiri text-lg text-[#f5e6a3]">بكل حب من نور إلى جنى — 2027</p>
+        </footer>
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT LOGIC                                          -->
+    <!-- ========================================================= -->
+    <script>
+        /* -------------------------------------------------------
+         * 1. Background Canvas: Golden Snow & Twinkling Stars
+         * ------------------------------------------------------- */
+        const bgCanvas = document.getElementById('bg-canvas');
+        const bgCtx = bgCanvas.getContext('2d');
+        const fxCanvas = document.getElementById('fx-canvas');
+        const fxCtx = fxCanvas.getContext('2d');
+
+        let snowflakes = [];
+        let stars = [];
+        let particles = [];
+
+        function resizeCanvases() {
+            bgCanvas.width = window.innerWidth;
+            bgCanvas.height = window.innerHeight;
+            fxCanvas.width = window.innerWidth;
+            fxCanvas.height = window.innerHeight;
+        }
+
+        function initBackground() {
+            snowflakes = [];
+            stars = [];
+            const snowCount = Math.min(Math.floor(window.innerWidth / 14), 75);
+            const starCount = Math.min(Math.floor(window.innerWidth / 18), 60);
+
+            for (let i = 0; i < snowCount; i++) {
+                snowflakes.push({
+                    x: Math.random() * bgCanvas.width,
+                    y: Math.random() * bgCanvas.height,
+                    r: Math.random() * 2.4 + 0.8,
+                    vy: Math.random() * 0.65 + 0.25,
+                    vx: (Math.random() - 0.5) * 0.35,
+                    alpha: Math.random() * 0.6 + 0.25,
+                    gold: Math.random() > 0.35
+                });
+            }
+
+            for (let i = 0; i < starCount; i++) {
+                stars.push({
+                    x: Math.random() * bgCanvas.width,
+                    y: Math.random() * bgCanvas.height * 0.85,
+                    r: Math.random() * 1.4 + 0.4,
+                    phase: Math.random() * Math.PI * 2,
+                    speed: Math.random() * 0.02 + 0.008
+                });
+            }
+        }
+
+        function animateBackground() {
+            bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
+
+            for (const s of stars) {
+                s.phase += s.speed;
+                const a = 0.2 + 0.7 * Math.abs(Math.sin(s.phase));
+                bgCtx.beginPath();
+                bgCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                bgCtx.fillStyle = `rgba(245, 230, 163, ${a})`;
+                bgCtx.fill();
+            }
+
+            for (const p of snowflakes) {
+                p.y += p.vy;
+                p.x += p.vx + Math.sin(p.y * 0.01) * 0.2;
+
+                if (p.y > bgCanvas.height + 10) {
+                    p.y = -10;
+                    p.x = Math.random() * bgCanvas.width;
+                }
+                if (p.x > bgCanvas.width + 10) p.x = -10;
+                if (p.x < -10) p.x = bgCanvas.width + 10;
+
+                bgCtx.beginPath();
+                bgCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                bgCtx.fillStyle = p.gold
+                    ? `rgba(212, 175, 55, ${p.alpha})`
+                    : `rgba(255, 250, 235, ${p.alpha * 0.85})`;
+                bgCtx.fill();
+            }
+
+            requestAnimationFrame(animateBackground);
+        }
+
+        /* -------------------------------------------------------
+         * 2. Golden Fireworks & Sparkle Bursts
+         * ------------------------------------------------------- */
+        function createFirework(x, y, count = 55) {
+            const palette = ['#fff6cf', '#f5e6a3', '#d4af37', '#ffdf7e', '#ffffff'];
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = Math.random() * 5.2 + 1.5;
+                particles.push({
+                    x, y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed,
+                    life: 1,
+                    decay: Math.random() * 0.016 + 0.012,
+                    size: Math.random() * 3 + 1.2,
+                    color: palette[Math.floor(Math.random() * palette.length)]
+                });
+            }
+        }
+
+        function launchFireworksSalvo(bursts = 4) {
+            for (let i = 0; i < bursts; i++) {
+                setTimeout(() => {
+                    const rx = window.innerWidth * (0.18 + Math.random() * 0.64);
+                    const ry = window.innerHeight * (0.18 + Math.random() * 0.42);
+                    createFirework(rx, ry, 60);
+                }, i * 320);
+            }
+        }
+
+        function animateFX() {
+            fxCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += 0.06;
+                p.vx *= 0.985;
+                p.life -= p.decay;
+
+                if (p.life <= 0) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+
+                fxCtx.save();
+                fxCtx.globalAlpha = p.life;
+                fxCtx.fillStyle = p.color;
+                fxCtx.shadowBlur = 8;
+                fxCtx.shadowColor = '#f5e6a3';
+                fxCtx.beginPath();
+                fxCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                fxCtx.fill();
+                fxCtx.restore();
+            }
+            requestAnimationFrame(animateFX);
+        }
+
+        /* -------------------------------------------------------
+         * 3. Romantic Piano / Music-Box Audio (Web Audio API)
+         * ------------------------------------------------------- */
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let musicInterval = null;
+        let noteIndex = 0;
+
+        const melody = [
+            261.63, 329.63, 392.00, 493.88,
+            440.00, 392.00, 329.63, 293.66,
+            220.00, 261.63, 329.63, 392.00,
+            349.23, 329.63, 293.66, 261.63
+        ];
+
+        const musicToggle = document.getElementById('music-toggle');
+        const vinylIcon = document.getElementById('vinyl-icon');
+        const musicLabel = document.getElementById('music-label');
+
+        function playPianoNote(freq) {
+            if (!audioCtx) return;
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const overtone = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            overtone.type = 'triangle';
+            overtone.frequency.setValueAtTime(freq * 2, now);
+
+            const overtoneGain = audioCtx.createGain();
+            overtoneGain.gain.setValueAtTime(0.08, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(0.11, now + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.2);
+
+            osc.connect(gain);
+            overtone.connect(overtoneGain);
+            overtoneGain.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(now);
+            overtone.start(now);
+            osc.stop(now + 2.3);
+            overtone.stop(now + 2.3);
+        }
+
+        function startMusic() {
+            try {
+                if (!audioCtx) {
+                    const AudioContext = window.AudioContext || window.webkitAudioContext;
+                    audioCtx = new AudioContext();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                if (isMusicPlaying) return;
+                isMusicPlaying = true;
+                vinylIcon.classList.add('vinyl-spinning');
+                musicLabel.textContent = 'إيقاف المزيكا';
+
+                playPianoNote(melody[noteIndex % melody.length]);
+                noteIndex++;
+                musicInterval = setInterval(() => {
+                    playPianoNote(melody[noteIndex % melody.length]);
+                    noteIndex++;
+                }, 950);
+            } catch (e) {}
+        }
+
+        function stopMusic() {
+            isMusicPlaying = false;
+            clearInterval(musicInterval);
+            vinylIcon.classList.remove('vinyl-spinning');
+            musicLabel.textContent = 'تشغيل المزيكا';
+        }
+
+        musicToggle.addEventListener('click', () => {
+            if (isMusicPlaying) stopMusic();
+            else startMusic();
+        });
+
+        /* -------------------------------------------------------
+         * 4. Opening Overlay Reveal
+         * ------------------------------------------------------- */
+        const introOverlay = document.getElementById('intro-overlay');
+        const mainContent = document.getElementById('main-content');
+        const openGiftBtn = document.getElementById('open-gift-btn');
+
+        openGiftBtn.addEventListener('click', () => {
+            startMusic();
+            launchFireworksSalvo(5);
+            introOverlay.style.opacity = '0';
+            introOverlay.style.transform = 'scale(1.06)';
+            setTimeout(() => {
+                introOverlay.style.display = 'none';
+                mainContent.style.opacity = '1';
+                observeSections();
+            }, 780);
+        });
+
+        document.getElementById('fireworks-btn').addEventListener('click', () => {
+            launchFireworksSalvo(5);
+        });
+
+        /* -------------------------------------------------------
+         * 5. Live Relationship Counter (Since April 26, 2025)
+         * ------------------------------------------------------- */
+        const startDate = new Date('2025-04-26T00:00:00').getTime();
+
+        function updateCounter() {
+            const now = Date.now();
+            const diff = Math.max(0, now - startDate);
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('count-days').textContent = days;
+            document.getElementById('count-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('count-minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('count-seconds').textContent = String(seconds).padStart(2, '0');
+        }
+        setInterval(updateCounter, 1000);
+        updateCounter();
+
+        /* -------------------------------------------------------
+         * 6. Snow Globe: "ليه بحبك؟" + Floating Inner Gold Snow
+         * ------------------------------------------------------- */
+        const globeSnowContainer = document.getElementById('globe-snow-container');
+        for (let i = 0; i < 18; i++) {
+            const flake = document.createElement('div');
+            flake.className = 'globe-flake';
+            flake.style.left = `${Math.random() * 100}%`;
+            flake.style.animationDuration = `${2.5 + Math.random() * 3.5}s`;
+            flake.style.animationDelay = `${Math.random() * 3}s`;
+            flake.style.width = `${2 + Math.random() * 3}px`;
+            flake.style.height = flake.style.width;
+            globeSnowContainer.appendChild(flake);
+        }
+
+        const loveReasons = [
+            "عشان ضحكتك لوحدها كفيلة تعدّل يومي كله 💛",
+            "عشان قلبك أبيض ونضيف من جوا ومفيش زيه",
+            "عشان وجودك جنبي بيديني أمان ملوش آخر",
+            "عشان إنتي شاطرة ومكافحة وبتتعبي عشان حلمك في تالتة ثانوي",
+            "عشان بتفهميني من غير ما أتكلم ومن نظرة واحدة",
+            "عشان إنتي أحلى صدفة حصلتلي في حياتي كلها",
+            "عشان معاكي عرفت يعني إيه حب بجد",
+            "عشان صورتك عايشة في قلبي وعقلي طول الوقت",
+            "عشان بتفرحي من قلبك وبتشاركي فرحتي كأنها فرحتك",
+            "عشان إنتي بنوتي وام وتين وأغلى إنسانة في دنيتي ❤️"
+        ];
+
+        let currentReasonIndex = -1;
+        const snowGlobeBtn = document.getElementById('snow-globe-btn');
+        const globeDome = document.getElementById('globe-dome');
+        const reasonText = document.getElementById('reason-text');
+        const reasonCounter = document.getElementById('reason-counter');
+
+        snowGlobeBtn.addEventListener('click', () => {
+            globeDome.classList.remove('globe-shaking');
+            void globeDome.offsetWidth;
+            globeDome.classList.add('globe-shaking');
+
+            const rect = globeDome.getBoundingClientRect();
+            createFirework(rect.left + rect.width / 2, rect.top + rect.height / 2, 32);
+
+            currentReasonIndex = (currentReasonIndex + 1) % loveReasons.length;
+            reasonText.style.opacity = '0';
+            setTimeout(() => {
+                reasonText.textContent = loveReasons[currentReasonIndex];
+                reasonText.style.opacity = '1';
+                reasonCounter.textContent = `سبب ${currentReasonIndex + 1} من ${loveReasons.length} • اضغطي تاني لسبب جديد 💛`;
+            }, 220);
+        });
+
+        /* -------------------------------------------------------
+         * 7. VIP Ticket Coupons (Saved in localStorage)
+         * ------------------------------------------------------- */
+        const vipCoupons = [
+            { id: 'c1', icon: 'fa-mug-hot', title: 'خروجة على ذوقك بالكامل', desc: 'في أي مكان تختاريه ومن غير أي اعتراض.' },
+            { id: 'c2', icon: 'fa-phone-volume', title: 'مكالمة مفتوحة وقت المذاكرة', desc: 'أفضل معاكي وأشجعك لحد ما تخلصي اللي وراكي.' },
+            { id: 'c3', icon: 'fa-gift', title: 'هدية مفاجأة في نص السنة', desc: 'تختاري وقتها بنفسك وتوصلك لحد عندك.' },
+            { id: 'c4', icon: 'fa-face-smile-beam', title: 'يوم من غير زعل وبس ضحك', desc: 'يوم كامل رايق ومفيش فيه غير الهزار والفرحة.' }
+        ];
+
+        const STORAGE_KEY = 'jana_vip_coupons_2027';
+
+        function getRedeemed() {
+            try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+            catch { return []; }
+        }
+
+        function saveRedeemed(list) {
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); }
+            catch {}
+        }
+
+        function renderCoupons() {
+            const grid = document.getElementById('coupons-grid');
+            const redeemed = getRedeemed();
+            grid.innerHTML = '';
+
+            vipCoupons.forEach((coupon) => {
+                const isUsed = redeemed.includes(coupon.id);
+                const card = document.createElement('div');
+                card.className = 'ticket-card rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden shadow-xl';
+
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-10 h-10 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/40 flex items-center justify-center text-[#f5e6a3]">
+                                <i class="fa-solid ${coupon.icon}"></i>
+                            </span>
+                            <span class="text-[10px] font-bold tracking-widest text-[#d4af37]/80 border border-[#d4af37]/30 px-2.5 py-1 rounded-full">VIP 2027</span>
+                        </div>
+                        <h3 class="font-amiri text-2xl font-bold text-[#f5e6a3] mb-1.5">${coupon.title}</h3>
+                        <p class="text-xs sm:text-sm text-[#e8e0c8]/80 leading-relaxed mb-5">${coupon.desc}</p>
+                    </div>
+
+                    ${isUsed ? `
+                        <div class="inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#d4af37]/15 border border-[#f5e6a3] text-[#f5e6a3] text-sm font-bold redeemed-stamp w-full">
+                            <span>تم التفعيل ✓</span>
+                        </div>
+                    ` : `
+                        <button data-coupon-id="${coupon.id}"
+                            class="redeem-btn w-full py-2.5 px-4 rounded-xl bg-gradient-to-l from-[#d4af37] to-[#f5e6a3] text-[#1a1303] text-sm font-bold shadow hover:brightness-110 active:scale-95 transition-all">
+                            تفعيل الكوبون
+                        </button>
+                    `}
+                `;
+                grid.appendChild(card);
+            });
+
+            document.querySelectorAll('.redeem-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const id = btn.getAttribute('data-coupon-id');
+                    const rect = btn.getBoundingClientRect();
+                    createFirework(rect.left + rect.width / 2, rect.top + rect.height / 2, 35);
+
+                    const current = getRedeemed();
+                    if (!current.includes(id)) {
+                        current.push(id);
+                        saveRedeemed(current);
+                    }
+                    renderCoupons();
+                });
+            });
+        }
+        renderCoupons();
+
+        /* -------------------------------------------------------
+         * 8. Wishing Lantern for 2027
+         * ------------------------------------------------------- */
+        const wishInput = document.getElementById('wish-input');
+        const sendWishBtn = document.getElementById('send-wish-btn');
+        const wishFeedback = document.getElementById('wish-feedback');
+
+        sendWishBtn.addEventListener('click', () => {
+            const text = wishInput.value.trim();
+            if (!text) {
+                wishFeedback.textContent = 'اكتبي أمنيتك الأول يا بنوتى ✨';
+                wishFeedback.style.opacity = '1';
+                return;
+            }
+
+            const rect = sendWishBtn.getBoundingClientRect();
+            createFirework(rect.left + rect.width / 2, rect.top + rect.height / 2, 42);
+
+            const lantern = document.createElement('div');
+            lantern.className = 'floating-lantern';
+            const driftX = (Math.random() - 0.5) * 140;
+            lantern.style.setProperty('--drift-x', `${driftX}px`);
+
+            const safeText = text.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            lantern.innerHTML = `
+                <div class="flex flex-col items-center">
+                    <div class="bg-[#0b2d24]/95 border border-[#f5e6a3]/70 text-[#f5e6a3] text-xs px-3 py-1 rounded-full mb-2 shadow-lg max-w-[190px] truncate">${safeText}</div>
+                    <div class="w-12 h-16 rounded-t-2xl rounded-b-lg bg-gradient-to-t from-[#d4af37] via-[#f5e6a3] to-[#fff8dc] shadow-[0_0_35px_rgba(245,230,163,0.95)] flex items-center justify-center">
+                        <div class="w-3.5 h-6 rounded-full bg-white/85 blur-[1px]"></div>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(lantern);
+            setTimeout(() => lantern.remove(), 6900);
+
+            wishInput.value = '';
+            wishFeedback.textContent = 'أمنيتك وصلت السما.. يا رب تتحقق كلها في 2027 💛';
+            wishFeedback.style.opacity = '1';
+            setTimeout(() => { wishFeedback.style.opacity = '0'; }, 4800);
+        });
+
+        /* -------------------------------------------------------
+         * 9. Scroll Reveal Observer
+         * ------------------------------------------------------- */
+        function observeSections() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal-section').forEach((sec) => observer.observe(sec));
+        }
+
+        window.addEventListener('resize', () => {
+            resizeCanvases();
+            initBackground();
+        });
+
+        window.onload = () => {
+            resizeCanvases();
+            initBackground();
+            animateBackground();
+            animateFX();
+        };
+    </script>
+</body>
+</html>
